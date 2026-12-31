@@ -1,0 +1,7 @@
+apiVersion: v1
+data:
+  firstname: Moses
+  lastname: Njoroge
+kind: ConfigMap
+metadata:
+  name: app-cm
